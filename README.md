@@ -1,5 +1,7 @@
 # Algorithms Analysis and Design (AD)
 
+[![.NET 8](https://img.shields.io/badge/C%23-.NET%208-purple.svg)]() [![Python](https://img.shields.io/badge/Final%20Project-Python-blue.svg)]()
+
 Course assignments, midterm exam, and final projects for **Algorithms Analysis and Design** (Spring 2021, Iran University of Science and Technology, Instructor: Dr. Sauleh Eetemadi).
 
 Course page: https://www.sauleh.ir/ad99/
@@ -28,3 +30,8 @@ Course page: https://www.sauleh.ir/ad99/
 dotnet test Algorithms-Analysis-and-Design.sln -c Release
 python FinalProject/GraphProject/community_analysis.py
 ```
+
+## License & Contact
+
+- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
+- **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
